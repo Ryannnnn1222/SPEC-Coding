@@ -1,15 +1,15 @@
-# SPEC-Coding + spec-hub 工作流
+# SPEC-Coding
 
-SPEC-Coding 是一套面向 Antigravity 和 Codex 的 Agent Skill，安装和调用时使用小写标识 `spec-coding`。它先盘点你的代码仓库，再建立协作规则和文档中心，让你用四句口令完成需求澄清、规格冻结、开发和验收。初始化只写协作文档，保护业务代码和原有 `docs/`。
+SPEC-Coding 是一套面向 Antigravity 和 Codex 的 Agent Skill，调用标识为 `spec-coding`。它先盘点你的代码仓库，再建立协作规则和 `spec-hub` 文档中心，让你用四句口令完成需求澄清、规格冻结、开发和验收。初始化只写协作文档，保护业务代码和原有 `docs/`。
 
 ## 安装
 
 ### 通过 skills.sh 安装
 
-准备好 Node.js 22.20 或更新版本。公开仓库发布后，在目标项目根目录运行下面的命令。请先把整个 `<你的GitHub用户名>`（包括尖括号）替换成真实用户名。
+准备好 Node.js 22.20 或更新版本，在目标项目根目录运行下面的命令。
 
 ```text
-npx skills add <你的GitHub用户名>/SPEC-Coding
+npx skills add Ryannnnn1222/SPEC-Coding
 ```
 
 安装器会引导你选择代理和安装范围。首次试用可选择项目级，技能只在该项目中使用。[skills CLI 官方文档](https://github.com/vercel-labs/skills)
