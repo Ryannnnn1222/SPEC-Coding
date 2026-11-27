@@ -1,11 +1,11 @@
 ---
-name: spec-hub-workflow
+name: spec-coding
 description: >-
-  在代码仓库初始化或迁移「SPEC Coding + spec-hub 文档中心 + 4 句极简口令」协作体系，兼容 Antigravity 与 Codex。
+  在代码仓库初始化或迁移「SPEC-Coding + spec-hub 文档中心 + 4 句极简口令」协作体系，兼容 Antigravity 与 Codex。
   当用户提到搭建 SPEC 工作流、初始化 spec-hub、配置 AGENTS.md 协作规范、引入 grillme 或 /grill-me 拍板流程、迁移 SPEC Coding 时使用。
 ---
 
-# SPEC Coding 与 spec-hub 协作工作流
+# SPEC-Coding 与 spec-hub 协作工作流
 
 初始化只盘点目标仓库，并创建或融合根目录的 `AGENTS.md` 和协作文档中心。**严禁修改任何业务代码，也严禁改动或删除目标项目原有 `docs/` 中的任何内容。** 后续日常协作继续保护原有 `docs/`，只有用户明确下达开工口令后，才按冻结的 SPEC 修改范围内的代码。
 
